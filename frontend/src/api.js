@@ -1,4 +1,4 @@
-const API = import.meta.env.VITE_API_URL || "http://127.0.0.1:5000/api";
+const API = import.meta.env.VITE_API_URL || "/api";
 let csrfToken = "";
 export async function refreshCsrf() {
   const r = await fetch(`${API}/csrf`, {credentials:"include"});
